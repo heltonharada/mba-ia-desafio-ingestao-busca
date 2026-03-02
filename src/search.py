@@ -42,7 +42,7 @@ def _vector_literal(values: list[float]) -> str:
   return "[" + ",".join(str(value) for value in values) + "]"
 
 
-def _get_context(question: str, top_k: int = 4) -> str:
+def _get_context(question: str, top_k: int = 10) -> str:
   if not DATABASE_URL:
     raise ValueError("Defina DATABASE_URL no .env")
   if not OPENAI_API_KEY:
